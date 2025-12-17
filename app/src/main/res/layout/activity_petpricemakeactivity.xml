@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Petpricemakeactivity">
+
+    <EditText
+        android:id="@+id/ratebox"
+        android:layout_width="157dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="36dp"
+        android:layout_marginBottom="467dp"
+        android:ems="10"
+        android:hint="Pet price for a day"
+        android:inputType="text" />
+
+    <Spinner
+        android:id="@+id/breedrate"
+        android:layout_width="wrap_content"
+        android:layout_height="39dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="19dp"
+        android:layout_marginEnd="241dp"
+        android:layout_marginBottom="469dp" />
+
+    <ImageView
+        android:id="@+id/picrate"
+        android:layout_width="95dp"
+        android:layout_height="86dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="290dp"
+        android:layout_marginBottom="569dp"
+        app:srcCompat="@drawable/addpic" />
+
+    <RadioGroup
+        android:id="@+id/pcchoise"
+        android:layout_width="142dp"
+        android:layout_height="65dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="63dp"
+        android:layout_marginBottom="573dp"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/radioButton2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dog" />
+
+        <RadioButton
+            android:id="@+id/radioButton4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cat" />
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/textView23"
+        android:layout_width="112dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="279dp"
+        android:layout_marginBottom="538dp"
+        android:text="Add pet picture"
+        android:textAlignment="center" />
+
+    <Button
+        android:id="@+id/rateupdatebtn"
+        android:layout_width="140dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="139dp"
+        android:layout_marginEnd="135dp"
+        android:layout_marginBottom="385dp"
+        android:backgroundTint="@color/black"
+        android:text="Update Rate" />
+
+    <Button
+        android:id="@+id/ratedeletebtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="290dp"
+        android:layout_marginEnd="9dp"
+        android:layout_marginBottom="385dp"
+        android:backgroundTint="@color/black"
+        android:text="Delete " />
+
+    <Button
+        android:id="@+id/addratebtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="9dp"
+        android:layout_marginEnd="290dp"
+        android:layout_marginBottom="385dp"
+        android:backgroundTint="@color/black"
+        android:text="Add Rate" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/petrateview"
+        android:layout_width="match_parent"
+        android:layout_height="289dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/textView18"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="124dp"
+        android:layout_marginBottom="321dp"
+        android:text="Pet Price Rates"
+        android:textSize="25dp" />
+
+    <TextView
+        android:id="@+id/textView21"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="89dp"
+        android:layout_marginEnd="91dp"
+        android:layout_marginBottom="688dp"
+        android:fontFamily="sans-serif"
+        android:text="Make Pet Rates"
+        android:textAlignment="center"
+        android:textSize="30dp"
+        android:textStyle="bold" />
+
+</RelativeLayout>
+

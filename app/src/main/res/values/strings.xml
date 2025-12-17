@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Fluffy</string>
+
+    <string-array name="breed">
+        <item>German Shepherd</item>
+        <item>Bulldog</item>
+        <item>Labrador Retriever</item>
+        <item>Beagle</item>
+        <item>Goldern Retriever</item>
+        <item>Persian Cat</item>
+        <item>Birman</item>
+        <item>Siberian Cat</item>
+        <item>American Curl</item>
+        <item>Bombay Cat</item>
+
+    </string-array>
+
+    <string-array name="ratebreed">
+        <item>German Shepherd</item>
+        <item>Bulldog</item>
+        <item>Labrador Retriever</item>
+        <item>Beagle</item>
+        <item>Goldern Retriever</item>
+        <item>Persian Cat</item>
+        <item>Birman</item>
+        <item>Siberian Cat</item>
+        <item>American Curl</item>
+        <item>Bombay Cat</item>
+    </string-array>
+
+</resources>
